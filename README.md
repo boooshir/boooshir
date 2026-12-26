@@ -10,9 +10,9 @@ I'm a full-stack developer with a passion for building digital products that peo
  
 📫 Reach me: [Twitter](https://x.com/boooshir_), [Facebook](https://facebook.com/boooshir/), [Instagram](https://instagram.com/teahaliasuam), [Email](mailto:hello.byahmad@gmail.com) <br>
 🤖 Current status: Indie Maker 💻 <br>
-🔭 Currently building: Habit app (habit tracker, Pomodoro task manager,  project task tracker)<br> 
+🔭 Currently building: GPS base tracking app (Mobile App), Offline map<br> 
 🌱 Currently learning: Rust <br>
-💬 Ask me about: TypeScript/Go<br>
+💬 Ask me about: TypeScript/Go/Rust<br>
 ⚡ You never know if you never try.
 
 # 📊 GitHub Stats:

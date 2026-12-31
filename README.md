@@ -45,8 +45,8 @@ Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to 
 |---|---|
 | [hyprwebapp](https://github.com/boooshir/hyprwebapp) | Go CLI that turns websites into standalone desktop app windows, with auto-fetched icons and browser auto-detection. |
 | [kansoapp](https://github.com/boooshir/kansoapp) | Kanso answers three questions: what am I doing right now, what matters today, and where do distracting thoughts go? Plan lightly, focus deeply, park fast, reflect kindly. |
-| [note-without-gorm](https://github.com/boooshir/note-without-gorm) | RESTful notes API in Go with go-chi, without GORM. |
-| [notes-with-graphql](https://github.com/boooshir/notes-with-graphql) | Notes app with Apollo Server, Express, and Next.js. |
+| [rust-chat](https://github.com/boooshir/rust-chat) | Real-time, room-based chat app with a Rust backend (axum + WebSockets + SQLite), a React + TypeScript client, and Caddy in Docker. |
+| [lazyvim-config](https://github.com/boooshir/lazyvim-config) | My personal LazyVim configuration for Neovim, written in Lua. |
 
 ## 📊 GitHub Stats
 

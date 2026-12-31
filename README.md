@@ -54,8 +54,6 @@ Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to 
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=boooshir&theme=gruvbox_light&hide_border=false)
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=boooshir&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true&layout=compact&hide=blade,ejs,vue,CSS,HTML)
-
 ## 📫 Reach Me
 
 - 🌐 [byalabs.pages.dev](https://byalabs.pages.dev)

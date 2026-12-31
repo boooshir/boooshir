@@ -1,40 +1,65 @@
- # Hello World! 👋 I'm [Bashir](https://byalabs.pages.dev) 👋
-**Full-stack developer crafting robust web applications**
+# Hi, I'm Bashir Ahmad 👋
 
-<!--
-**bangsyir/bangsyir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to end — from interface to API to deployment — mainly with TypeScript, Go, and Rust.
 
-Here are some ideas to get you started: -->
-## About Me
-I'm a full-stack developer with a passion for building digital products that people love. I specialize in React, TypeScript, Node.js, and Go — working from design through to deployment.
- 
-📫 Reach me: [Twitter](https://x.com/boooshir_), [Facebook](https://facebook.com/boooshir/), [Instagram](https://instagram.com/teahaliasuam), [Email](mailto:hello.byahmad@gmail.com) <br>
-🤖 Current status: Indie Maker 💻 <br>
-🔭 Currently building: GPS base tracking app (Mobile App), Offline map<br> 
-🌱 Currently learning: Rust <br>
-💬 Ask me about: TypeScript/Go/Rust<br>
-⚡ You never know if you never try.
+- 🔭 **Currently building:** GPS base tracking app (mobile) and an offline map
+- 🌱 **Currently learning:** Rust
+- 💬 **Ask me about:** TypeScript, Go, Rust
+- ⚡ **Motto:** You never know if you never try.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=boooshir&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=boooshir&theme=gruvbox_light&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=boooshir&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true&layout=compact&&hide=blade,ejs,vue,CSS,HTML)
+## 🛠️ Tech Stack
 
-# 🛠️ Tech Stack 
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?logo=javascript&logoColor=%23F7DF1E)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?logo=javascript&logoColor=%23F7DF1E)
-![Bun](https://img.shields.io/badge/Bun-FBF0DF?logo=bun&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-%23000000?logo=rust&logoColor=white)
+
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Tanstack-start](https://img.shields.io/badge/tanstack-start?logo=tanstack)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Remix](https://img.shields.io/badge/Remix-000000?logo=remix&logoColor=white)
+![TanStack Start](https://img.shields.io/badge/TanStack_Start-FF4154?logo=tanstack&logoColor=white)
+
+**Backend & Runtime**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-FBF0DF?logo=bun&logoColor=black)
 ![Hono](https://img.shields.io/badge/Hono-FF6B00?logo=hono&logoColor=white)
-![Express](https://img.shields.io/badge/Express-FFF?logo=express&logoColor=black)
-![Remix](https://img.shields.io/badge/Remix-FFF?logo=remix&logoColor=black)
-![Nextjs](https://img.shields.io/badge/Next.js-FFF?logo=next.js&logoColor=black)
-![Drizzle](https://img.shields.io/badge/drizzle-orm?logo=drizzle)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?logo=Prisma&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+
+**Data & ORM**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F015?logo=drizzle&logoColor=black)
+
+## 📌 Featured Projects
+
+| Project | Description |
+|---|---|
+| [ecmar](https://github.com/boooshir/ecmar) | Embeddable JavaScript engine written in Rust — run scripts in Rust apps, call Rust from JavaScript, and limit script work. |
+| [go-interview-practice](https://github.com/boooshir/go-interview-practice) | Interactive Go interview platform with 30+ challenges, instant feedback, AI interview simulation, and leaderboards. |
+| [note-without-gorm](https://github.com/boooshir/note-without-gorm) | RESTful notes API in Go with go-chi, without GORM. |
+| [notes-with-graphql](https://github.com/boooshir/notes-with-graphql) | Notes app with Apollo Server, Express, and Next.js. |
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=boooshir&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=boooshir&theme=gruvbox_light&hide_border=false)
+
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=boooshir&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true&layout=compact&hide=blade,ejs,vue,CSS,HTML)
+
+## 📫 Reach Me
+
+- 🌐 [byalabs.pages.dev](https://byalabs.pages.dev)
+- 🐦 [Twitter / X](https://x.com/boooshir_)
+- 📘 [Facebook](https://facebook.com/boooshir/)
+- 📸 [Instagram](https://instagram.com/teahaliasuam)
+- ✉️ [hello.byahmad@gmail.com](mailto:hello.byahmad@gmail.com)

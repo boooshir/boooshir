@@ -56,7 +56,7 @@ Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to 
 
 ## 📫 Reach Me
 
-- 🌐 [byalabs.pages.dev](https://byalabs.pages.dev)
+- 🌐 [byacraft.pages.dev](https://byacraft.pages.dev)
 - 🐦 [Twitter / X](https://x.com/boooshir_)
 - 📘 [Facebook](https://facebook.com/boooshir/)
 - 📸 [Instagram](https://instagram.com/teahaliasuam)

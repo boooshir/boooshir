@@ -43,8 +43,8 @@ Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to 
 
 | Project | Description |
 |---|---|
-| [ecmar](https://github.com/boooshir/ecmar) | Embeddable JavaScript engine written in Rust — run scripts in Rust apps, call Rust from JavaScript, and limit script work. |
-| [go-interview-practice](https://github.com/boooshir/go-interview-practice) | Interactive Go interview platform with 30+ challenges, instant feedback, AI interview simulation, and leaderboards. |
+| [hyprwebapp](https://github.com/boooshir/hyprwebapp) | Go CLI that turns websites into standalone desktop app windows, with auto-fetched icons and browser auto-detection. |
+| [kansoapp](https://github.com/boooshir/kansoapp) | Kanso answers three questions: what am I doing right now, what matters today, and where do distracting thoughts go? Plan lightly, focus deeply, park fast, reflect kindly. |
 | [note-without-gorm](https://github.com/boooshir/note-without-gorm) | RESTful notes API in Go with go-chi, without GORM. |
 | [notes-with-graphql](https://github.com/boooshir/notes-with-graphql) | Notes app with Apollo Server, Express, and Next.js. |
 

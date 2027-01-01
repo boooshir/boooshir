@@ -43,6 +43,7 @@ Full-stack developer in Kuala Lumpur, Malaysia. I build web applications end to 
 
 | Project | Description |
 |---|---|
+| [heartbyte](https://github.com/boooshir/heartbyte) | Linux system monitor and manager in Blood-lang. |
 | [hyprwebapp](https://github.com/boooshir/hyprwebapp) | Go CLI that turns websites into standalone desktop app windows, with auto-fetched icons and browser auto-detection. |
 | [kansoapp](https://github.com/boooshir/kansoapp) | Kanso answers three questions: what am I doing right now, what matters today, and where do distracting thoughts go? Plan lightly, focus deeply, park fast, reflect kindly. |
 | [rust-chat](https://github.com/boooshir/rust-chat) | Real-time, room-based chat app with a Rust backend (axum + WebSockets + SQLite), a React + TypeScript client, and Caddy in Docker. |
